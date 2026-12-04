@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+generated_media/
+quill_data.json
